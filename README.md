@@ -53,6 +53,7 @@ CodeAlpha Machine Learning Intern
 
 ## 📞 Contact
 - GitHub: [@harshitgavita-07](https://github.com/harshitgavita-07)
+- Linkedin Profile:- [www.linkedin.com/in/harshit-gavita-bb90b3202]
 
 ---
 
